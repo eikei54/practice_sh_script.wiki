@@ -3,15 +3,12 @@ Welcome to the practice_sh_script wiki!
 The beginner for bash script
 https://eng-entrance.com/linux-plactice-shellscript
 
-1. hoge
-1. foo
-
 
 1. 「bash」シェルのバージョンを確認してみよう。
 1. 「bash」のプログラムファイルが何処にあるのか「which」コマンドで確認してみよう。
 1. 「echo」コマンドを使用して「hello_world」と表示してみよう。
 1. 「echo」で表示した文字列を「testfile」にリダイレクトしてみよう。
-1.  パイプを使用してみよう。「ls」コマンドの結果をパイプで「sort」コマンドへ繋ごう。
+1.   パイプを使用してみよう。「ls」コマンドの結果をパイプで「sort」コマンドへ繋ごう。
 1. 「sh」ファイルを作成して「chmod」で実行権限を与えてみよう。
 1. 「sh」の一行目にスクリプトとして必要な文字列を記述しよう。
 1. 「sh」シェルスクリプトに「#」でコメントを記述してみよう。
